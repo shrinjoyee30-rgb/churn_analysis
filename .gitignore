@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+data/raw/*.csv
+data/churn.duckdb
+data/churn.duckdb.wal
+data/exports/dashboard.json
+.venv/
